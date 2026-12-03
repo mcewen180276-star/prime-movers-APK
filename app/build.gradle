@@ -1,0 +1,7 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'com.primemovers.studio'
+ compileSdk 35
+ defaultConfig { applicationId 'com.primemovers.studio'; minSdk 26; targetSdk 34; versionCode 1; versionName '1.0' }
+ signingConfigs { debug { storeFile file(System.getenv('HOME') + '/.android/debug.keystore') } }
+}
